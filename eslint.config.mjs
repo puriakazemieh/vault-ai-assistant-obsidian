@@ -7,6 +7,7 @@ export default defineConfig(
     "node_modules",
     "dist",
     "release",
+    "tests",
     "esbuild.config.mjs",
     "main.js",
     "versions.json",

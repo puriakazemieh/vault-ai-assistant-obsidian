@@ -381,3 +381,188 @@
 .vault-ai-memory-result small { color: var(--text-muted); }
 .vault-ai-memory-result p { margin: 6px 0 0; color: var(--text-muted); white-space: pre-wrap; }
 .vault-ai-memory-memory-file { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid var(--background-modifier-border); padding: 8px 0; overflow-wrap: anywhere; }
+
+/* Citations, Web Sources, Usage & Transparency */
+.vault-ai-citations, .vault-ai-web-sources {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--background-modifier-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 11px;
+}
+.vault-ai-citations-label {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.vault-ai-citation-chip, .vault-ai-chip-btn {
+  background: var(--background-primary-alt);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  color: var(--text-accent);
+}
+.vault-ai-citation-chip:hover, .vault-ai-chip-btn:hover {
+  background: var(--background-modifier-hover);
+}
+.vault-ai-web-link {
+  color: var(--text-accent);
+  text-decoration: underline;
+  font-size: 11px;
+}
+.vault-ai-usage-meta {
+  margin-top: 6px;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+.vault-ai-transparency-bar {
+  font-size: 10px;
+  color: var(--text-muted);
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  background: var(--background-primary-alt);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.vault-ai-attach-button.is-active {
+  color: var(--text-accent);
+  background: var(--background-modifier-hover);
+}
+
+/* Related Notes & Semantic Search Tabs */
+.vault-ai-panel-scroll {
+  flex-grow: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vault-ai-panel-bar, .vault-ai-search-form, .vault-ai-result-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.vault-ai-search-form input {
+  flex: 1;
+  min-width: 140px;
+}
+.vault-ai-mini-btn {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Diff View & Modals */
+.vault-ai-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.vault-ai-inline-input {
+  width: 100%;
+  min-height: 70px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  margin-bottom: 10px;
+}
+.vault-ai-modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.vault-ai-action-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.vault-ai-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--background-modifier-hover);
+}
+.vault-ai-badge--create, .vault-ai-badge--applied {
+  background: rgba(74, 222, 128, 0.2);
+  color: #16a34a;
+}
+.vault-ai-badge--modify, .vault-ai-badge--rejected {
+  background: rgba(251, 191, 36, 0.2);
+  color: #d97706;
+}
+.vault-ai-badge--delete, .vault-ai-badge--failed {
+  background: rgba(248, 113, 113, 0.2);
+  color: #dc2626;
+}
+.vault-ai-diff-container {
+  max-height: 360px;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  margin-top: 8px;
+}
+.vault-ai-diff-line {
+  padding: 1px 8px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.vault-ai-diff-line--add {
+  background: rgba(74, 222, 128, 0.16);
+}
+.vault-ai-diff-line--remove {
+  background: rgba(248, 113, 113, 0.16);
+  text-decoration: line-through;
+}
+.vault-ai-error-box, .vault-ai-warning-box {
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.vault-ai-error-box {
+  background: rgba(248, 113, 113, 0.15);
+  border: 1px solid var(--text-error);
+  color: var(--text-error);
+}
+.vault-ai-warning-box {
+  background: rgba(251, 191, 36, 0.15);
+  border: 1px solid #d97706;
+}
+.vault-ai-code-preview {
+  background: var(--background-primary-alt);
+  padding: 10px;
+  border-radius: 8px;
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  overflow-x: auto;
+}
+.vault-ai-log-row {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: 12px;
+}
+.vault-ai-muted {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+.vault-ai-full-width {
+  width: 100%;
+}
